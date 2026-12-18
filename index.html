@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sky's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Sky's Portfolio</h1>
+        <p>Cybersecurity Student | Aspiring Ethical Hacker | Developer</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button onclick="changeTheme()">Toggle Theme</button>
+    </header>
+
+    <main>
+        <section id="about">
+            <div class="profile-placeholder">
+                <img src="profile.jpg.jpeg" alt="Sky's Profile Picture">
+            </div>
+            <h2>Hello, I'm a Cybersecurity Student</h2>
+            <p>I'm a cybersecurity student passionate about technology, ethical hacking , networking and software development.
+                I'm constantly learning and building practical skills to solve real-world technical challenges.
+                Welcome to my personal portfolio website.</p>
+        </section>
+
+<section id="skills">
+    <h2>My Technical Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h3>HTML</h3>
+            <p>Building website structures.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS</h3>
+            <p>Designing and styling websites.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Python</h3>
+            <p>Learning programming and automation.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Cybersecurity</h3>
+            <p>Learning ethical hacking and security.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Networking</h3>
+            <p>Designed and configured a simulated network using Cisco Packet Tracer, including IP addressing, DHCP, router configuration and connectivity testing.</p>
+        </div>
+
+    </div>
+</section>
+
+        <section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project-card" onclick="showProject('portfolio')">
+            <h3>Personal Portfolio</h3>
+            <p>A website showcasing my skills and projects.</p>
+            <span>HTML, CSS, JavaScript</span>
+        </div>
+
+        <div class="project-card" onclick="showProject('network')">
+            <h3>Network Configuration Lab</h3>
+            <p>A simulated network built using Cisco Packet Tracer.</p>
+            <span>Networking, Cisco Packet Tracer</span>
+        </div>
+
+        <div class="project-card" onclick="showProject('cybersecurity')">
+            <h3>Cybersecurity Lab</h3>
+            <p>A practical cybersecurity learning environment.</p>
+            <span>Kali Linux, Nmap</span>
+        </div>
+
+    </div>
+</section>
+
+    </div>
+</section>
+
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <p>Interested in working together or discussing technology? Feel free to reach out. </p>
+
+            <div class="contact-links">
+                <a href="https://mail.google.com/mail/?view=cm&to=isbelamondi@gmail.com"target="_blank">Email Me</a>
+                <a href="https://github.com/iam-sky025"target="_blank">Github</a>
+                <a href="https://wa.me/254113219564"target="_blank">Whatsapp</a>
+            </div>
+        </section>
+    
+        <div id="projectModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeProject()">&times;</span>
+        <h2 id="modalTitle">Project Title</h2>
+        <p id="modalDescription">Project Description</p>
+    </div>
+</div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<footer>
+    <p>&copy; 2026 Sky's Portfolio. All rights reserved.</p>
+    <p>Built with HTML, CSS and JavaScript.</p>
+</footer>
+<button id="up" onclick="scrollToTop()">&#8593</button>
