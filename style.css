@@ -759,3 +759,58 @@ nav a:hover {
     }
 }
 
+
+
+/* =====================================
+   FINAL HERO READABILITY & PORTRAIT FIX
+===================================== */
+
+/* Consistent charcoal grey text */
+
+.hero-label,
+.hero-description,
+.image-caption {
+    color: #333333;
+}
+
+/* About/hero paragraph readability */
+
+.hero-description {
+    font-size: 17px;
+    line-height: 1.9;
+    font-weight: 500;
+    max-width: 480px;
+}
+
+/* Remove the unnecessary 2026 stamp */
+
+.hero-stamp {
+    display: none !important;
+}
+
+/* Restore natural portrait colours */
+
+.image-frame img {
+    filter: none;
+    object-position: center;
+}
+
+/* Keep portrait frame clean */
+
+.image-frame {
+    border-color: var(--red);
+    box-shadow: 15px 15px 0 var(--ink);
+}
+
+/* Smooth text appearance */
+
+.hero-label {
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.image-caption {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
