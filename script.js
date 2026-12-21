@@ -66,7 +66,7 @@ window.onclick = function(event) {
 .hero-label,
 .hero-description,
 .image-caption {
-    color: #333333;
+    color: #111111;
 }
 
 /* About/hero paragraph readability */
