@@ -615,19 +615,6 @@ nav a:hover {
     padding: 15px;
 }
 
-.hero-image::before {
-    content: "";
-    position: absolute;
-    width: 280px;
-    height: 280px;
-    background: var(--red);
-    border-radius: 50%;
-    top: 50px;
-    left: 50%;
-    transform: translateX(-50%);
-    z-index: 1;
-}
-
 .image-frame {
     position: relative;
     z-index: 2;
