@@ -476,7 +476,7 @@ section {
     --paper: #f2f0e9;
     --ink: #111111;
     --red: #ed2939;
-    --grey: #777777;
+    --grey: #111111;
 }
 
 /* Main page background */
@@ -540,7 +540,7 @@ nav a:hover {
 /* Hero text */
 
 .hero-label {
-    color: var(--red);
+    color:#111111;
     font-size: 12px;
     font-weight: 900;
     letter-spacing: 3px;
@@ -562,9 +562,9 @@ nav a:hover {
 
 .hero-description {
     max-width: 480px;
-    font-size: 16px;
+    font-size: 17px;
     line-height: 1.8;
-    color: #444;
+    color: #111111;
     margin-bottom: 30px;
 }
 
@@ -630,34 +630,12 @@ nav a:hover {
     display: block;
     object-fit: cover;
     object-position: center;
-    filter: grayscale(100%) contrast(1.1);
+    filter:none; 
     transition: 0.5s ease;
 }
 
 .image-frame img:hover {
     filter: grayscale(0%);
-}
-
-/* Red decorative stamp */
-
-.hero-stamp {
-    position: absolute;
-    z-index: 3;
-    top: 5px;
-    right: -15px;
-    width: 100px;
-    height: 100px;
-    background: var(--red);
-    color: white;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    font-size: 20px;
-    font-weight: 1000;
-    line-height: 1;
-    transform: rotate(12deg);
-    border: 3px solid var(--ink);
 }
 
 .image-caption {
@@ -667,6 +645,7 @@ nav a:hover {
     font-size: 10px;
     font-weight: 900;
     letter-spacing: 2px;
+    color: #111111;
 }
 
 /* Moving ticker */
@@ -736,12 +715,6 @@ nav a:hover {
         height: 390px;
     }
 
-    .hero-stamp {
-        width: 80px;
-        height: 80px;
-        font-size: 16px;
-    }
-
     header {
         padding: 15px 5%;
     }
@@ -760,57 +733,3 @@ nav a:hover {
 }
 
 
-
-/* =====================================
-   FINAL HERO READABILITY & PORTRAIT FIX
-===================================== */
-
-/* Consistent charcoal grey text */
-
-.hero-label,
-.hero-description,
-.image-caption {
-    color: #3D2B1F;
-}
-
-/* About/hero paragraph readability */
-
-.hero-description {
-    font-size: 17px;
-    line-height: 1.9;
-    font-weight: 500;
-    max-width: 480px;
-}
-
-/* Remove the unnecessary 2026 stamp */
-
-.hero-stamp {
-    display: none !important;
-}
-
-/* Restore natural portrait colours */
-
-.image-frame img {
-    filter: none;
-    object-position: center;
-}
-
-/* Keep portrait frame clean */
-
-.image-frame {
-    border-color: var(--red);
-    box-shadow: 15px 15px 0 var(--ink);
-}
-
-/* Smooth text appearance */
-
-.hero-label {
-    font-weight: 800;
-    letter-spacing: 2px;
-}
-
-.image-caption {
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 1.5px;
-}
