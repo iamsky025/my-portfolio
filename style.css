@@ -618,10 +618,10 @@ nav a:hover {
 .image-frame {
     position: relative;
     z-index: 2;
-    border: 5px solid var(--red);
-    transform: rotate(3deg);
-    background: var(--ink);
-    box-shadow: 15px 15px 0 var(--ink);
+    border: 4px solid var(--ink);
+    transform: rotate(2deg);
+    background: var(--paper);
+    box-shadow: 16px 16px 0 var(--red);
 }
 
 .image-frame img {
@@ -630,8 +630,12 @@ nav a:hover {
     display: block;
     object-fit: cover;
     object-position: center;
-    filter:none; 
-    transition: 0.5s ease;
+    filter: none;
+    transition: transform 0.4s ease;
+}
+
+.image-frame img:hover {
+    transform: scale(1.02);
 }
 
 .image-frame img:hover {
