@@ -56,3 +56,32 @@ window.onclick = function(event) {
     }
 };
 
+/* HERO READABILITY FIX */
+
+.hero-description {
+    color: #222222;
+    font-size: 17px;
+    line-height: 1.9;
+    font-weight: 500;
+}
+
+.hero-label {
+    color: #c5162e;
+}
+
+.image-caption {
+    color: #222222;
+}
+
+/* Remove decorative stamp completely */
+
+.hero-stamp {
+    display: none;
+}
+
+/* Keep portrait clearly visible */
+
+.image-frame img {
+    filter: none;
+    object-position: center;
+}
