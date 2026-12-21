@@ -56,32 +56,57 @@ window.onclick = function(event) {
     }
 };
 
-/* HERO READABILITY FIX */
+
+/* =====================================
+   FINAL HERO READABILITY & PORTRAIT FIX
+===================================== */
+
+/* Consistent charcoal grey text */
+
+.hero-label,
+.hero-description,
+.image-caption {
+    color: #333333;
+}
+
+/* About/hero paragraph readability */
 
 .hero-description {
-    color: #222222;
     font-size: 17px;
     line-height: 1.9;
     font-weight: 500;
+    max-width: 480px;
 }
 
-.hero-label {
-    color: #c5162e;
-}
-
-.image-caption {
-    color: #222222;
-}
-
-/* Remove decorative stamp completely */
+/* Remove the unnecessary 2026 stamp */
 
 .hero-stamp {
-    display: none;
+    display: none !important;
 }
 
-/* Keep portrait clearly visible */
+/* Restore natural portrait colours */
 
 .image-frame img {
     filter: none;
     object-position: center;
+}
+
+/* Keep portrait frame clean */
+
+.image-frame {
+    border-color: var(--red);
+    box-shadow: 15px 15px 0 var(--ink);
+}
+
+/* Smooth text appearance */
+
+.hero-label {
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.image-caption {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
 }
