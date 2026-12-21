@@ -505,8 +505,7 @@ header h1 {
 }
 
 header p {
-    color: var(--grey);
-}
+    color: #000000;
 
 nav a {
     color: var(--ink);
@@ -736,4 +735,17 @@ nav a:hover {
     }
 }
 
+/* Vertical editorial label */
 
+.hero-side-label {
+    position: absolute;
+    left: 25px;
+    top: 50%;
+    transform: translateY(-50%) rotate(180deg);
+    writing-mode: vertical-rl;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    color: var(--ink);
+    opacity: 0.65;
+}
