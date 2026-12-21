@@ -476,7 +476,7 @@ section {
     --paper: #f2f0e9;
     --ink: #111111;
     --red: #ed2939;
-    --grey: #111111;
+    --black: #000000;
 }
 
 /* Main page background */
@@ -540,7 +540,7 @@ nav a:hover {
 /* Hero text */
 
 .hero-label {
-    color:#111111;
+    color:#000000;
     font-size: 12px;
     font-weight: 900;
     letter-spacing: 3px;
@@ -564,7 +564,7 @@ nav a:hover {
     max-width: 480px;
     font-size: 17px;
     line-height: 1.8;
-    color: #111111;
+    color: #000000;
     margin-bottom: 30px;
 }
 
@@ -658,7 +658,7 @@ nav a:hover {
     font-size: 10px;
     font-weight: 900;
     letter-spacing: 2px;
-    color: #111111;
+    color: #000000;
 }
 
 /* Moving ticker */
