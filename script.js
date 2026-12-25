@@ -1,57 +1,67 @@
-function showMessage() {
-    alert("Hello! Welcome to my portfolio.");
+
+// ==============================
+// REVEAL SECTIONS ON SCROLL
+// ==============================
+
+const sections = document.querySelectorAll(".content-section");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.15
+});
+
+sections.forEach((section) => {
+    section.classList.add("reveal");
+    observer.observe(section);
+});
+
+
+// ==============================
+// CURRENT YEAR
+// ==============================
+
+const year = new Date().getFullYear();
+
+const footerYear = document.querySelector("#footer-year");
+
+if (footerYear) {
+    footerYear.textContent = year;
 }
 
-function changeTheme() {
-    document.body.classList.toggle("light-mode");
+
+// ==============================
+// MOBILE MENU SUPPORT
+// ==============================
+
+const navigationLinks = document.querySelectorAll(".bottom-bar a");
+
+navigationLinks.forEach((link) => {
+    link.addEventListener("click", () => {
+        const target = document.querySelector(link.getAttribute("href"));
+
+        if (target) {
+            target.scrollIntoView({
+                behavior: "smooth"
+            });
+        }
+    });
+});
+
+
+// ==============================
+// PORTRAIT IMAGE FALLBACK
+// ==============================
+
+const portrait = document.querySelector(".portrait img");
+
+if (portrait) {
+    portrait.addEventListener("error", () => {
+        console.error("Portrait image could not be loaded. Check sky.png.");
+    });
 }
-
-function scrollToTop() {
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    })
-}
-
-window.onscroll = function() {
-    const button = document.getElementById("up");
-
-    const atBottom =
-    window.innerHeight + window.scrollY >=
-    document.documentElement.scrollHeight - 5;
-
-    button.style.display = atBottom ? "flex" : "none";
-};
-
-function showProject(project) {
-    const modal = document.getElementById("projectModal");
-    const title = document.getElementById("modalTitle");
-    const description = document.getElementById("modalDescription");
-
-    if (project === "portfolio") {
-        title.textContent = "Personal Portfolio";
-        description.textContent = "A personal website built using HTML, CSS and JavaScript to showcase my skills, projects and contact information.";
-    }
-    else if (project === "network") {
-        title.textContent = "Network Configuration Lab";
-        description.textContent = "A simulated network configured using Cisco Packet Tracer, featuring IP addressing, DHCP, router configuration and connectivity testing.";
-    }
-    else if (project === "cybersecurity") {
-        title.textContent = "Cybersecurity Lab";
-        description.textContent = "A practical learning environment using Kali Linux and tools such as Nmap to explore network scanning, enumeration and vulnerability assessment.";
-    }
-
-    modal.style.display = "flex";
-}
-
-function closeProject() {
-    document.getElementById("projectModal").style.display = "none";
-}
-
-window.onclick = function(event) {
-    const modal = document.getElementById("projectModal");
-
-    if (event.target === modal) {
-        closeProject();
-    }
-};
