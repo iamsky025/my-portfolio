@@ -550,3 +550,168 @@ a {
     opacity: 1;
     transform: translateY(0);
 }
+
+
+/* =========================
+   MAIN NAVIGATION
+========================= */
+
+.main-nav {
+    position: absolute;
+    top: 85px;
+    left: 5.5%;
+    right: 5.5%;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 22px;
+    background: rgba(20, 20, 20, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    border-radius: 5px;
+}
+
+.nav-brand {
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.nav-brand span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a,
+.nav-contact {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #aaa;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-contact:hover {
+    color: var(--accent);
+}
+
+.nav-contact {
+    color: white;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 6px;
+}
+
+/* HERO POSITIONING */
+
+.hero {
+    padding-top: 145px;
+}
+
+.top-bar {
+    position: absolute;
+    top: 30px;
+    left: 5.5%;
+    right: 5.5%;
+}
+
+/* PROJECT CARDS */
+
+.project {
+    position: relative;
+    padding: 35px;
+    margin-top: 20px;
+    background: #111;
+    border: 1px solid #252525;
+    transition: 0.35s ease;
+}
+
+.project:hover {
+    border-color: #703037;
+    transform: translateY(-5px);
+}
+
+.project h3 {
+    transition: 0.3s;
+}
+
+.project:hover h3 {
+    color: var(--accent);
+}
+
+/* FOOTER */
+
+.site-footer {
+    padding: 30px 10%;
+    background: #080808;
+    border-top: 1px solid #222;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #777;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.site-footer a {
+    color: #aaa;
+}
+
+.site-footer a:hover {
+    color: var(--accent);
+}
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 700px) {
+    .main-nav {
+        top: 75px;
+        left: 5%;
+        right: 5%;
+        padding: 13px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 8px;
+        letter-spacing: 0;
+    }
+
+    .nav-contact {
+        display: none;
+    }
+
+    .hero {
+        padding-top: 145px;
+    }
+
+    .top-bar {
+        top: 20px;
+        left: 6%;
+        right: 6%;
+    }
+
+    .site-footer {
+        padding: 25px 7%;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 380px) {
+    .nav-links {
+        gap: 8px;
+    }
+
+    .nav-links a {
+        font-size: 7px;
+    }
+}
